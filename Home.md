@@ -1,0 +1,11 @@
+- Assembly modelling
+- Bottom–Up as well as Top–Down design
+- Interactive and collaborative design
+- Hybrid modeling, Solid and Surface modeling
+- Decupling geometry and semantics 
+- System Dynamics (Modelica)
+- Model-Based Systems Engineering (SysML/UML)
+- FB design
+- OpenGL and glTF-WebGL
+- DLH
+
