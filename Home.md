@@ -1,6 +1,6 @@
 - Assembly modelling
 - Bottom–Up as well as Top–Down design
-- Interactive and collaborative design
+- Interactive and Collaborative Data/Information/Knowledge System
 - Hybrid modeling, Solid and Surface modeling
 - Decupling geometry and semantics 
 - System Dynamics (Modelica)
